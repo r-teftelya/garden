@@ -1,0 +1,28 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #555;
+  background: #2a2a2a;
+  color: #fff;
+  outline: none;
+  transition: 0.15s ease;
+}
+
+.input:focus {
+  border-color: #5aff5a;
+}
+
+.error {
+  border-color: #ff6b6b;
+}
+
+.errorText {
+  font-size: 12px;
+  color: #ff6b6b;
+}

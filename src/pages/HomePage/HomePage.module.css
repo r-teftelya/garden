@@ -1,0 +1,70 @@
+.page { padding: 20px 0 60px; }
+
+.hero {
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1f1f1f, #2b2b2b);
+  border: 1px solid #444;
+  padding: 40px;
+  margin-bottom: 36px;
+}
+
+.heroTitle {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.heroSub {
+  margin-top: 10px;
+  opacity: 0.85;
+  font-size: 18px;
+}
+
+.heroBtn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #5aff5a;
+  color: #1b1b1b;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+.section { margin-top: 28px; }
+
+.sectionTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.h2 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.more {
+  color: #5aff5a;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1100px) {
+  .heroTitle { font-size: 40px; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 22px; }
+  .heroTitle { font-size: 34px; }
+  .grid { grid-template-columns: 1fr; }
+}
